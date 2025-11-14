@@ -1,6 +1,6 @@
 # Claude Code SDK MLflow Trace Recovery
 
-This repo demonstrates a minimal working example of being able to recover partially-completed traces while using MLflow's built‑in Anthropic autologging for the Claude Code SDK.
+This repo demonstrates a minimal working example of recovering partially-completed traces while using MLflow's built‑in Anthropic autologging for the Claude Code SDK.
 
 ## Context
 
